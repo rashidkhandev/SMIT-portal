@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SMIT Student Portal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="./style.css">
+  </head>
+<body>
+
+<aside class="sidebar">
+  <div class="sidebar-logo">
+    <div class="logo-box">SMIT</div>
+    <div>
+      <div class="logo-text">Saylani Mass</div>
+      <div class="logo-sub">IT Training</div>
+    </div>
+    <button class="sidebar-toggle"><i class="fas fa-chevron-left"></i></button>
+  </div>
+ 
+  <nav>
+    <a class="nav-item active" data-page="dashboard" onclick="showPage('dashboard', this)">
+      <i class="fas fa-th-large"></i> Dashboard
+    </a>
+    <a class="nav-item" data-page="progress" onclick="showPage('progress', this)">
+      <i class="fas fa-chart-line"></i> Progress
+    </a>
+    <a class="nav-item" data-page="attendance" onclick="showPage('attendance', this)">
+      <i class="fas fa-calendar-check"></i> Attendance
+    </a>
+    <a class="nav-item" data-page="payment" onclick="showPage('payment', this)">
+      <i class="fas fa-credit-card"></i> Payment
+    </a>
+    <a class="nav-item" data-page="assignment" onclick="showPage('assignment', this)">
+      <i class="fas fa-tasks"></i> Assignment
+    </a>
+    <a class="nav-item" data-page="quiz" onclick="showPage('quiz', this)">
+      <i class="fas fa-question-circle"></i> Quiz
+    </a>
+  </nav>
+ 
+  <div class="sidebar-user">
+    <div class="user-avatar">MR</div>
+    <div>
+      <div class="user-name">Muhammad Ra...</div>
+      <div class="user-roll">Roll: 814293</div>
+    </div>
+  </div>
+</aside>
+<div class="main">
+  <div class="topbar">
+    <div class="breadcrumb">
+      <a href="#"><i class="fas fa-home"></i></a>
+      <span class="sep">›</span>
+      <span class="current" id="breadcrumb-text">Modern Web Application Development</span>
+    </div>
+    <div class="topbar-right">
+      <button class="btn-feedback">Feedback</button>
+    </div>
+  </div>
+  <div class="page-content active" id="page-dashboard">
+    <div class="content-row">
+      <div class="content-left">
+        <div class="stat-row">
+          <div class="stat-card">
+            <div>
+              <div class="stat-num">43/43</div>
+              <div class="stat-label">Attendance</div>
+            </div>
+            <div class="stat-icon green"><i class="fas fa-clock"></i></div>
+          </div>
+          <div class="stat-card">
+            <div>
+              <div class="stat-num">5/23</div>
+              <div class="stat-label">Assignment</div>
+            </div>
+            <div class="stat-icon purple"><i class="fas fa-graduation-cap"></i></div>
+          </div>
+        </div>
+        <div>
+          <div class="section-title">Active Course</div>
+        </div>
+        <div class="course-card">
+          <div class="course-header">
+            <div class="course-name">Modern Web Application Development</div>
+            <span class="badge-enrolled">ENROLLED</span>
+          </div>
+          <div class="course-code"><i class="fas fa-book"></i> WMA</div>
+ 
+          <div class="schedule-pills">
+            <span class="pill">Mon 09:00 AM – 12:00 PM</span>
+            <span class="pill">Tue 09:00 AM – 12:00 PM</span>
+            <span class="pill">Wed 09:00 AM – 12:00 PM</span>
+            <span class="pill">Thu 09:00 AM – 12:00 PM</span>
+            <span class="pill">Fri 09:00 AM – 12:00 PM</span>
+            <span class="pill">Sat 09:00 AM – 12:00 PM</span>
+          </div>
+ 
+          <div class="progress-row">
+            <div class="progress-bar-wrap">
+              <div class="progress-bar-fill" style="width:20%"></div>
+            </div>
+            <span class="progress-pct">20%</span>
+          </div>
+ 
+          <div class="course-meta">
+            <div class="meta-item"><i class="fas fa-hashtag"></i><span class="meta-label">Batch:</span> 20</div>
+            <div class="meta-item"><i class="fas fa-id-badge"></i><span class="meta-label">Roll:</span> 814293</div>
+            <div class="meta-item"><i class="fas fa-map-marker-alt"></i><span class="meta-label">Campus:</span> Malir Campus</div>
+            <div class="meta-item"><i class="fas fa-city"></i><span class="meta-label">City:</span> Karachi</div>
+          </div>
+        </div>
+        <div class="fee-card">
+          <div class="fee-card-header">Fee</div>
+          <table>
+            <thead>
+              <tr>
+                <th>Month</th><th>Amount</th><th>Due Date</th><th>Voucher ID</th><th>1Bill Invoice</th><th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td colspan="6"><div class="empty-state"><p>No Payment Records</p><p>There are no payment records available at this time.</p></div></td></tr>
+            </tbody>
+          </table>
+        </div>
+   </div>
+      <div class="right-panel">
+        <div class="panel-card">
+          <div class="panel-card-header"><i class="fas fa-calendar-alt"></i> Class Schedule</div>
+          <div class="calendar-days">
+            <div class="cal-day"><div class="day-name">Sun</div><div class="day-num">05</div></div>
+            <div class="cal-day active"><div class="day-name">Mon</div><div class="day-num">06</div></div>
+            <div class="cal-day active"><div class="day-name">Tue</div><div class="day-num">07</div></div>
+            <div class="cal-day active"><div class="day-name">Wed</div><div class="day-num">08</div></div>
+            <div class="cal-day active"><div class="day-name">Thu</div><div class="day-num">09</div></div>
+            <div class="cal-day active"><div class="day-name">Fri</div><div class="day-num">10</div></div>
+            <div class="cal-day active"><div class="day-name">Sat</div><div class="day-num">11</div></div>
+          </div>
+          <div class="tab-row">
+            <button class="tab-btn" onclick="switchTab('assignments')">Assignments</button>
+            <button class="tab-btn active" onclick="switchTab('quizzes')">Quizzes</button>
+            <button class="tab-btn" onclick="switchTab('events')">Events</button>
+          </div>
+          <div class="tab-content" id="tab-assignments">📝 No upcoming assignments</div>
+          <div class="tab-content active" id="tab-quizzes">No upcoming quizzes</div>
+          <div class="tab-content" id="tab-events">🎉 No upcoming events</div>
+        </div>
+      </div>
+ 
+    </div>
+  </div>
+  <div class="page-content" id="page-progress">
+    <div class="section-title" style="font-size:16px">My Progress</div>
+    <div class="progress-list">
+      <div class="progress-item">
+        <div class="progress-item-header"><span class="progress-item-title">HTML & CSS Basics</span><span class="progress-item-pct">100%</span></div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:100%"></div></div>
+      </div>
+      <div class="progress-item">
+        <div class="progress-item-header"><span class="progress-item-title">JavaScript Fundamentals</span><span class="progress-item-pct">80%</span></div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:80%"></div></div>
+      </div>
+      <div class="progress-item">
+        <div class="progress-item-header"><span class="progress-item-title">React.js</span><span class="progress-item-pct">45%</span></div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:45%"></div></div>
+      </div>
+      <div class="progress-item">
+        <div class="progress-item-header"><span class="progress-item-title">Node.js & Express</span><span class="progress-item-pct">20%</span></div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:20%"></div></div>
+      </div>
+      <div class="progress-item">
+        <div class="progress-item-header"><span class="progress-item-title">MongoDB</span><span class="progress-item-pct">5%</span></div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:5%"></div></div>
+      </div>
+      <div class="progress-item">
+        <div class="progress-item-header"><span class="progress-item-title">Overall Course Progress</span><span class="progress-item-pct">20%</span></div>
+        <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:20%"></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="page-content" id="page-attendance">
+    <div class="section-title" style="font-size:16px">Attendance Record</div>
+    <div class="att-summary">
+      <div class="att-stat green"><div class="val">43</div><div class="lbl">Present</div></div>
+      <div class="att-stat red"><div class="val">0</div><div class="lbl">Absent</div></div>
+      <div class="att-stat"><div class="val">100%</div><div class="lbl">Percentage</div></div>
+    </div>
+    <div class="att-table">
+      <table>
+        <thead><tr><th>#</th><th>Date</th><th>Day</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Jan 06, 2025</td><td>Monday</td><td class="status-present">Present</td></tr>
+          <tr><td>2</td><td>Jan 07, 2025</td><td>Tuesday</td><td class="status-present">Present</td></tr>
+          <tr><td>3</td><td>Jan 08, 2025</td><td>Wednesday</td><td class="status-present">Present</td></tr>
+          <tr><td>4</td><td>Jan 09, 2025</td><td>Thursday</td><td class="status-present">Present</td></tr>
+          <tr><td>5</td><td>Jan 10, 2025</td><td>Friday</td><td class="status-present">Present</td></tr>
+          <tr><td>6</td><td>Jan 11, 2025</td><td>Saturday</td><td class="status-present">Present</td></tr>
+          <tr><td>7</td><td>Jan 13, 2025</td><td>Monday</td><td class="status-present">Present</td></tr>
+          <tr><td>8</td><td>Jan 14, 2025</td><td>Tuesday</td><td class="status-present">Present</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+ 
+ 
+  
+  <div class="page-content" id="page-payment">
+    <div class="section-title" style="font-size:16px">Fee & Payment</div>
+    <div class="pay-status"><i class="fas fa-info-circle"></i> No payment records found for your account at this time.</div>
+    <div class="fee-card">
+      <div class="fee-card-header">Payment History</div>
+      <table>
+        <thead><tr><th>Month</th><th>Amount</th><th>Due Date</th><th>Voucher ID</th><th>1Bill Invoice</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td colspan="6"><div class="empty-state"><p>No Payment Records</p><p>There are no payment records available at this time.</p></div></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="page-content" id="page-assignment">
+    <div class="section-title" style="font-size:16px">Assignments (5 / 23)</div>
+    <div class="assignment-list">
+      <div class="assignment-card">
+        <div><div class="asgn-title">Assignment 1 – HTML Structure</div><div class="asgn-due">Due: Jan 10, 2025</div></div>
+        <span class="asgn-badge submitted">Submitted</span>
+      </div>
+      <div class="assignment-card">
+        <div><div class="asgn-title">Assignment 2 – CSS Flexbox Layout</div><div class="asgn-due">Due: Jan 17, 2025</div></div>
+        <span class="asgn-badge submitted">Submitted</span>
+      </div>
+      <div class="assignment-card">
+        <div><div class="asgn-title">Assignment 3 – Responsive Design</div><div class="asgn-due">Due: Jan 24, 2025</div></div>
+        <span class="asgn-badge submitted">Submitted</span>
+      </div>
+      <div class="assignment-card">
+        <div><div class="asgn-title">Assignment 4 – JavaScript DOM</div><div class="asgn-due">Due: Feb 05, 2025</div></div>
+        <span class="asgn-badge submitted">Submitted</span>
+      </div>
+      <div class="assignment-card">
+        <div><div class="asgn-title">Assignment 5 – JS Events & Forms</div><div class="asgn-due">Due: Feb 12, 2025</div></div>
+        <span class="asgn-badge submitted">Submitted</span>
+      </div>
+      <div class="assignment-card">
+        <div><div class="asgn-title">Assignment 6 – Fetch API</div><div class="asgn-due">Due: Feb 19, 2025</div></div>
+        <span class="asgn-badge pending">Pending</span>
+      </div>
+      <div class="assignment-card">
+        <div><div class="asgn-title">Assignment 7 – React Basics</div><div class="asgn-due">Due: Mar 01, 2025</div></div>
+        <span class="asgn-badge missing">Missing</span>
+      </div>
+    </div>
+  </div>
+  <div class="page-content" id="page-quiz">
+    <div class="section-title" style="font-size:16px">Quiz Results</div>
+    <div class="quiz-list">
+      <div class="quiz-card">
+        <div><div class="quiz-title">Quiz 1 – HTML Basics</div><div class="quiz-info">Taken: Jan 13, 2025 · Total: 20 marks</div></div>
+        <div class="quiz-score">18/20</div>
+      </div>
+      <div class="quiz-card">
+        <div><div class="quiz-title">Quiz 2 – CSS Selectors</div><div class="quiz-info">Taken: Jan 20, 2025 · Total: 20 marks</div></div>
+        <div class="quiz-score">16/20</div>
+      </div>
+      <div class="quiz-card">
+        <div><div class="quiz-title">Quiz 3 – JavaScript Basics</div><div class="quiz-info">Taken: Feb 03, 2025 · Total: 25 marks</div></div>
+        <div class="quiz-score">22/25</div>
+      </div>
+      <div class="quiz-card">
+        <div><div class="quiz-title">Quiz 4 – DOM Manipulation</div><div class="quiz-info">Taken: Feb 10, 2025 · Total: 20 marks</div></div>
+        <div class="quiz-score">15/20</div>
+      </div>
+      <div class="quiz-card">
+        <div><div class="quiz-title">Quiz 5 – React Intro</div><div class="quiz-info">Upcoming · Total: 30 marks</div></div>
+        <div class="quiz-score" style="color:#6b7280; font-size:13px">Upcoming</div>
+      </div>
+    </div>
+  </div>
+ 
+</div>
+</body>
+</html>
+ 
